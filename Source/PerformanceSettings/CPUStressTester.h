@@ -9,7 +9,7 @@ class PERFORMANCESETTINGS_API FCPUStressTestWorker : public FRunnable, FNoncopya
 {
 public:
 	FCPUStressTestWorker(int32 InTargetUtilPercent)
-		: TargetUtilPercent(InTargetUtilPercent), stopped(false)
+		: stopped(false), TargetUtilPercent(InTargetUtilPercent)
 	{
 		Thread = FRunnableThread::Create(this, TEXT("CPUStressTestThread"));
 	}
